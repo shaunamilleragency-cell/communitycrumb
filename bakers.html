@@ -236,7 +236,8 @@ grid.innerHTML=list.map(card).join('')+empty;none.style.display=list.length?'non
 function show(){const b=BAKERS.find(x=>x.id===location.hash.slice(1));if(!b){det.classList.remove('show');return}
 det.innerHTML='<img src="'+esc(b.img)+'" alt="'+esc(b.name)+'"><div><p class="kicker">Community Baker</p><h2>'+esc(b.name)+'</h2><p class="town">'+esc(b.town)+'</p><div class="tags">'+b.makes.map(m=>'<span>'+esc(m)+'</span>').join('')+'</div><p class="serif" style="font-size:18px">'+esc(b.story)+'</p><p><b>How to order:</b> '+esc(b.how)+'</p><div class="links">'+links(b)+'</div></div>';det.classList.add('show');det.scrollIntoView({behavior:'smooth',block:'start'})}
 q.addEventListener('input',draw);town.addEventListener('change',draw);window.addEventListener('hashchange',show);draw();show();
-const f=document.getElementById('joinForm');f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';document.getElementById('thanks').style.display='block'});
+const f=document.getElementById('joinForm');f.addEventListener('submit',e=>{e.preventDefault();const d={};new FormData(f).forEach((v,k)=>{d[k]=v;});d._subject='Community Bakers: new bakery request';d._template='table';d._captcha='false';const b=f.querySelector('button');if(b){b.disabled=true;b.textContent='Sending...';}
+fetch('https://formsubmit.co/ajax/shaunamilleragency@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(r=>r.json()).then(()=>{f.style.display='none';document.getElementById('thanks').style.display='block'}).catch(()=>{if(b){b.disabled=false;b.textContent='Try again';}});});
 }
 </script>
 </body>
