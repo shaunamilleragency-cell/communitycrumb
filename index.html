@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community Crumb | Baking Recipes and Community Cooking in Weber County, Utah</title>
+<meta name="description" content="Cookies, sourdough and family recipes from the Community Crumb kitchen and our neighbors' kitchens. Seasonal stickers and printables. Weber County, Utah.">
+<link rel="canonical" href="https://communitycrumb.com/">
+<meta property="og:title" content="Community Crumb: recipes from our kitchen and our neighbors'">
+<meta property="og:description" content="Cookies, sourdough and family recipes, plus Community Cooking visits in neighbors' kitchens.">
+<meta property="og:image" content="https://communitycrumb.com/img/cookies-plate.jpg">
+<meta property="og:url" content="https://communitycrumb.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--cream:#FEF7E7;--paper:#FFFDF8;--oat:#F3E7D3;--brown:#4A2C17;--ink:#33241A;--caramel:#B97A3E;--jam:#E10238;--jam-deep:#B8022E;--leaf:#6E8F5E;--line:#E9DCC5;--muted:#7A6656}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 "Nunito Sans","Segoe UI",Arial,sans-serif}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--brown);line-height:1.15;letter-spacing:.01em;margin:0 0 .4em}
+h2{font-size:clamp(28px,3.6vw,40px)}
+.serif{font-family:Lora,Georgia,serif}
+a{color:var(--jam-deep)}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+/* top strip */
+.strip{background:var(--brown);color:var(--cream);text-align:center;font-size:15px;padding:8px 14px}
+.strip a{color:#FFD9A8;font-weight:800}
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hd{display:flex;align-items:center;gap:18px;padding:10px 22px;max-width:1180px;margin:auto}
+.hd .brand img{height:84px;width:auto}
+nav.main{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+nav.main a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--brown);text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.main a:hover{background:var(--oat)}
+.sbtn{background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:40px;font-size:15px;white-space:nowrap}
+.srch{border:1px solid var(--line);border-radius:40px;padding:8px 14px;font:inherit;font-size:15px;width:170px;background:#fff}
+@media(max-width:860px){.hd{flex-wrap:wrap;gap:8px}.hd .brand img{height:64px}.sbtn{margin-left:auto}nav.main{order:3;flex:0 0 100%;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}nav.main a{white-space:nowrap;padding:6px 10px}.srch{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;max-width:1180px;margin:28px auto 0;padding:0 22px}
+.hero .ph{border-radius:22px 0 0 22px;overflow:hidden;min-height:440px;background:#ddd}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{background:var(--cream);border-radius:0 22px 22px 0;padding:48px 42px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--caramel);margin:0 0 10px}
+.hero h1{font-size:clamp(32px,4.2vw,50px)}
+.hero p{font-family:Lora,Georgia,serif;font-size:20px;margin:0 0 22px}
+.searchbig{display:flex;background:#fff;border:2px solid var(--line);border-radius:50px;overflow:hidden}
+.searchbig input{flex:1;min-width:0;border:0;padding:14px 20px;font:inherit;outline:0}
+.searchbig button{border:0;background:var(--brown);color:#fff;font-weight:800;padding:0 22px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips a{background:#fff;border:1px solid var(--line);border-radius:30px;padding:5px 14px;font-size:14px;font-weight:700;color:var(--brown);text-decoration:none}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .ph{border-radius:22px 22px 0 0;min-height:0;height:260px}.hero .tx{border-radius:0 0 22px 22px;padding:30px 24px}}
+section{padding:64px 0}
+.sec-hd{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.sec-hd a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none}
+/* category circles */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;text-align:center}
+.cat a{text-decoration:none;color:var(--brown);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.cat .c{width:150px;height:150px;border-radius:50%;overflow:hidden;margin:0 auto 10px;border:5px solid var(--cream);box-shadow:0 0 0 2px var(--line);background:var(--oat);display:flex;align-items:center;justify-content:center}
+.cat .c img{width:100%;height:100%;object-fit:cover}
+.cat .c.t{font:700 22px Cinzel,serif;color:var(--brown);padding:14px;line-height:1.1}
+/* community cooking feature */
+.cc{background:var(--cream)}
+.ccg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ccg .pic{border-radius:22px;overflow:hidden;position:relative}
+.ccg .pic img{width:100%;height:440px;object-fit:cover}
+.badge{position:absolute;left:18px;top:18px;background:var(--jam);color:#fff;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:30px}
+.steps{list-style:none;padding:0;margin:18px 0 24px}
+.steps li{display:flex;gap:14px;margin:12px 0}
+.steps b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brown);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif}
+.btn{display:inline-block;background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:40px}
+.btn.ghost{background:transparent;color:var(--brown)!important;border:2px solid var(--brown)}
+@media(max-width:860px){.ccg{grid-template-columns:1fr}.ccg .pic img{height:300px}}
+/* classics list */
+.classics{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:900px){.classics{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.classics{grid-template-columns:1fr}}
+.rc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rc .im{aspect-ratio:4/3;overflow:hidden;background:var(--oat);display:flex;align-items:center;justify-content:center;font:700 26px Cinzel,serif;color:var(--caramel);text-align:center;padding:20px}
+.rc .im:has(img){padding:0}.rc .im img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.rc .bd{padding:16px 18px 20px}
+.tag{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.rc h3{font-size:21px;margin:4px 0 6px}
+.rc p{margin:0;font-size:16px;color:var(--muted)}
+.soon{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--caramel)}
+/* stickers */
+.stk{background:var(--oat)}
+.stkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.st{background:#fff;border-radius:18px;padding:18px;text-align:center;border:1px solid var(--line)}
+.st img{width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:12px;background:#fff}
+.st h3{font-size:20px;margin:12px 0 4px}
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.about .pic img{border-radius:50% 50% 22px 22px;height:460px;width:100%;object-fit:cover}
+.about p{font-family:Lora,Georgia,serif;font-size:19px}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .pic img{height:320px}}
+/* newsletter */
+.news{background:var(--brown);color:var(--cream);border-radius:26px;padding:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.news h2{color:var(--cream)}
+.news form{display:flex;flex-direction:column;gap:10px}
+.news input,.news select{padding:13px 16px;border-radius:12px;border:0;font:inherit}
+.news button{background:var(--jam);color:#fff;border:0;font-weight:800;padding:14px;border-radius:40px;font-size:17px;cursor:pointer}
+@media(max-width:860px){.news{grid-template-columns:1fr;padding:28px}}
+/* footer */
+footer{background:var(--cream);border-top:1px solid var(--line);margin-top:64px;padding:44px 0 26px;font-size:16px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+footer h4{font-family:Cinzel,serif;color:var(--brown);margin:0 0 8px;font-size:17px}
+footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
+.fine{text-align:center;color:var(--muted);font-size:14px;margin-top:26px}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+.sgh{font-size:22px;margin:26px 0 12px;color:var(--caramel)}
+.stkg{display:flex!important;flex-wrap:wrap;justify-content:center;gap:20px}.stkg .st{flex:0 0 240px}
+.st{display:flex;flex-direction:column;align-items:center}
+.st img{width:190px;height:190px;object-fit:contain;background:#fff;border-radius:50%;box-shadow:0 2px 10px rgba(74,44,23,.12)}
+.season{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.st h3{font-size:17px;min-height:2.6em;margin:14px 0 2px;display:flex;align-items:center;justify-content:center}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stkg .st{flex:0 0 calc(50% - 10px)}.st img{width:130px;height:130px}.st h3{font-size:15px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://communitycrumb.com/#org","name":"Community Crumb","url":"https://communitycrumb.com/","logo":"https://communitycrumb.com/img/logo.png","description":"Baking recipes, Community Cooking stories from neighbors' kitchens, and seasonal stickers. Weber County, Utah.","areaServed":{"@type":"AdministrativeArea","name":"Weber County, Utah"},"sameAs":["https://www.facebook.com/729027753621024"]},
+{"@type":"WebSite","@id":"https://communitycrumb.com/#site","url":"https://communitycrumb.com/","name":"Community Crumb","publisher":{"@id":"https://communitycrumb.com/#org"},"inLanguage":"en-US"}
+]}
+</script>
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta name="theme-color" content="#4A2C17">
+</head>
+<body>
+
+<div class="strip">New: <b>Community Cooking</b>, recipes from our neighbors' kitchens. <a href="#join">Get each new recipe by email →</a></div>
+
+<header><div class="hd">
+<a class="brand" href="#top"><img src="img/logo.png" alt="Community Crumb"></a>
+<nav class="main"><a href="#recipes">Recipes</a><a href="#community">Community Cooking</a><a href="#stickers">Stickers</a><a href="bakers.html">Community Bakers</a><a href="#about">About</a></nav>
+<input class="srch" type="search" placeholder="Search recipes" aria-label="Search recipes">
+<a class="sbtn" href="#join">Subscribe</a>
+</div></header>
+
+<div class="hero" id="top">
+<div class="ph"><img src="img/cookies-plate.jpg" alt="Fresh-baked chocolate chip cookies on a yellow plate"></div>
+<div class="tx">
+<p class="kicker">Baked with love · Shared with neighbors</p>
+<h1>Recipes from our kitchen, and yours.</h1>
+<p>Cookies, sourdough and the family recipes our neighbors make best, written so anyone can bake them at home.</p>
+<form class="searchbig" onsubmit="return false"><input type="search" placeholder="What are you craving?" aria-label="Search recipes"><button>Search</button></form>
+<div class="chips"><a href="#recipes">Cookies</a><a href="#recipes">Sourdough</a><a href="#recipes">Holiday baking</a><a href="#community">Neighbor recipes</a></div>
+</div>
+</div>
+
+<section id="browse"><div class="wrap">
+<div class="sec-hd"><h2>Browse the kitchen</h2></div>
+<div class="cats">
+<div class="cat"><a href="#recipes"><div class="c"><img src="img/cookies-tray.jpg" alt=""></div>Cookies</a></div>
+<div class="cat"><a href="#recipes"><div class="c"><img src="img/bread-jalapeno.jpg" alt=""></div>Bread &amp; Sourdough</a></div>
+<div class="cat"><a href="#recipes"><div class="c"><img src="img/tools.jpg" alt=""></div>Baking Basics</a></div>
+<div class="cat"><a href="#community"><div class="c t">From Our Neighbors</div>Neighbor Recipes</a></div>
+<div class="cat"><a href="#recipes"><div class="c"><img src="img/treat-wrap.jpg" alt=""></div>Gifts &amp; Treat Boxes</a></div>
+<div class="cat"><a href="#stickers"><div class="c" style="background:#fff"><img src="img/sticker-santa-cookies.jpg" alt=""></div>Stickers</a></div>
+</div>
+</div></section>
+
+<section class="cc" id="community"><div class="wrap ccg">
+<div class="pic"><img src="img/bread-dome.jpg" alt="Fresh sourdough loaves under a glass dome"><span class="badge">Community Cooking</span></div>
+<div>
+<p class="kicker">A neighbor's kitchen, every month</p>
+<h2>Community Cooking with Community Crumb</h2>
+<p class="serif" style="font-size:19px">Some of the best recipes never make it into a cookbook. They live in a neighbor's head, on a stained index card, or in a grandmother's hands. So we go cook with them.</p>
+<ul class="steps">
+<li><b>1</b><div><strong>We cook together</strong> in a community member's kitchen while they make a dish they love.</div></li>
+<li><b>2</b><div><strong>Their story is shared</strong> on Ogden Valley Info &amp; Events, so you get to meet the cook.</div></li>
+<li><b>3</b><div><strong>The recipe is saved here</strong>, written step by step, ready to print and pass on.</div></li>
+</ul>
+<a class="btn" href="#contact">Nominate a neighbor cook</a> &nbsp; <a class="btn ghost" href="#join">Get the recipes</a>
+</div>
+</div></section>
+
+<section id="recipes"><div class="wrap">
+<div class="sec-hd"><div><p class="kicker">The Community Crumb classics</p><h2>Our favorite cookies</h2></div><a href="#join">Get them first by email →</a></div>
+<p style="max-width:760px;margin-top:-6px">These are the cookies people asked for again and again. Each recipe is coming to the blog with step-by-step photos.</p>
+<div class="classics">
+<div class="rc"><div class="im">Millionaire Shortbread</div><div class="bd"><span class="tag">Cookies · Holiday</span><h3>Millionaire Shortbread</h3><p>Buttery shortbread, caramel and chocolate in one bite.</p><span class="soon">Recipe coming soon</span></div></div>
+<div class="rc"><div class="im">Gingerbread Men</div><div class="bd"><span class="tag">Cookies · Holiday</span><h3>Gingerbread Men</h3><p>Soft, spiced and made for decorating with kids.</p><span class="soon">Recipe coming soon</span></div></div>
+<div class="rc"><div class="im">Thumbprint Cookies</div><div class="bd"><span class="tag">Cookies</span><h3>Thumbprint Cookies</h3><p>Vanilla or chocolate, with raspberry, lemon or orange filling.</p><span class="soon">Recipe coming soon</span></div></div>
+<div class="rc"><div class="im">Triple Chocolate Chip</div><div class="bd"><span class="tag">Cookies · Year-round</span><h3>Triple Chocolate Chip</h3><p>For when one kind of chocolate isn't enough.</p><span class="soon">Recipe coming soon</span></div></div>
+<div class="rc"><div class="im">Oatmeal Chocolate Chip Pecan</div><div class="bd"><span class="tag">Cookies · Year-round</span><h3>Oatmeal Chocolate Chip Pecan</h3><p>Chewy, nutty and a little old-fashioned.</p><span class="soon">Recipe coming soon</span></div></div>
+<div class="rc"><div class="im"><img src="img/bread-jalapeno.jpg" alt="Cheese jalapeño sourdough loaves cooling on a rack"></div><div class="bd"><span class="tag">Bread</span><h3>Organic Artisan Sourdough</h3><p>The everyday loaf, plus flavors like cheese jalapeño and lemon blueberry.</p><span class="soon">Recipe coming soon</span></div></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="sec-hd"><div><p class="kicker">Behind the scenes</p><h2>From the Community Crumb kitchen</h2></div><a href="https://www.facebook.com/729027753621024">Follow along →</a></div>
+<div class="gal"><img src="img/cookies-tray2.jpg" alt="Cookies on a baking sheet"><img src="img/dough2.jpg" alt="Bread dough resting on parchment"><img src="img/tools.jpg" alt="Dough whisks and baking tools"><img src="img/cookies-cooling.jpg" alt="Cookies cooling on parchment"><img src="img/colors.jpg" alt="Natural fruit and vegetable powders for coloring"><img src="img/bread-loaf.jpg" alt="A sliced sourdough loaf"><img src="img/vanilla.jpg" alt="Pure vanilla extract and powder"><img src="img/treat-wrap.jpg" alt="A cookie wrapped in pumpkin paper"></div>
+</div></section>
+<section class="stk" id="stickers"><div class="wrap">
+<div class="sec-hd"><div><p class="kicker">Stickers &amp; printables</p><h2>Seasonal sticker sets</h2></div></div>
+<p style="max-width:760px;margin-top:-6px">Print them for gift tags, treat bags, jar lids and lunch notes.</p>
+<div class="stkg"><div class="st"><img src="img/sticker-cheer-train.jpg" alt="Christmas train sticker"><h3>How Sweet It Is</h3><span class="season">Christmas</span></div><div class="st"><img src="img/sticker-cocoa.jpg" alt="Hot cocoa mug sticker"><h3>Cocoa Mug</h3><span class="season">Christmas</span></div><div class="st"><img src="img/sticker-santa-cookies.jpg" alt="Santa-approved cookies sticker"><h3>Santa-Approved Cookies</h3><span class="season">Christmas</span></div><div class="st"><img src="img/sticker-something-sweet.jpg" alt="Gingerbread man sticker"><h3>A Little Something Sweet</h3><span class="season">Christmas</span></div><div class="st"><img src="img/sticker-gobble.jpg" alt="Gobble til you wobble sticker"><h3>Gobble Til You Wobble</h3><span class="season">Thanksgiving &amp; Fall</span></div><div class="st"><img src="img/sticker-thankful.jpg" alt="Thankful for you pumpkin sticker"><h3>Thankful for You</h3><span class="season">Thanksgiving &amp; Fall</span></div><div class="st"><img src="img/sticker-mushroom.jpg" alt="Community Crumb mushroom sticker"><h3>Community Crumb Mushrooms</h3><span class="season">Thanksgiving &amp; Fall</span></div><div class="st"><img src="img/sticker-just-a-bite.jpg" alt="Vampire just a bite sticker"><h3>Just a Bite</h3><span class="season">Halloween</span></div><div class="st"><img src="img/sticker-meowgical.jpg" alt="Black cat Halloween sticker"><h3>Have a Meow-gical Halloween</h3><span class="season">Halloween</span></div><div class="st"><img src="img/sticker-witch-kitty.jpg" alt="Black cat witch sticker"><h3>Witchy Kitty</h3><span class="season">Halloween</span></div><div class="st"><img src="img/sticker-valentine.jpg" alt="Valentine hearts sticker"><h3>Happy Valentine's Day</h3><span class="season">Valentine's Day</span></div></div><p style="margin-top:22px"><span class="soon">Printable downloads coming soon</span></p>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="pic"><img src="img/gift-bag.jpg" alt="A Community Crumb treat bag tied with ribbon"></div>
+<div>
+<p class="kicker">Hello, neighbor</p>
+<h2>About Community Crumb</h2>
+<p>Community Crumb started with homemade cookies and sourdough, made with good ingredients and wrapped up to share. Organic ingredients when we can, and free-range eggs.</p>
+<p>Now it's also home to Community Cooking: a place to celebrate the people who feed our community, and to keep their recipes going for the next generation.</p>
+<a class="btn ghost" href="#contact">Say hello</a>
+</div>
+</div></section>
+
+<div class="wrap" id="join">
+<div class="news">
+<div><p class="kicker" style="color:#FFD9A8">Free, once in a while</p><h2>Get new recipes in your inbox</h2><p class="serif" style="font-size:18px;margin:0">New Community Cooking recipes, seasonal stickers, and the first word when fresh-baked orders open.</p></div>
+<form id="joinForm"><input name="name" placeholder="First name" required><input name="email" type="email" placeholder="Email address" required><select name="interest"><option>Everything</option><option>New recipes</option><option>Sticker sets</option><option>When orders open</option></select><button type="submit">Sign me up</button></form>
+</div>
+</div>
+
+<section id="contact"><div class="wrap" style="max-width:760px">
+<h2>Nominate a cook or say hello</h2>
+<p>Know someone whose cooking deserves to be shared? Tell us about them.</p>
+<form id="contactForm" style="display:grid;gap:12px">
+<input name="name" placeholder="Your name" required style="padding:13px 16px;border:1px solid var(--line);border-radius:12px;font:inherit">
+<input name="email" type="email" placeholder="Email" required style="padding:13px 16px;border:1px solid var(--line);border-radius:12px;font:inherit">
+<textarea name="message" rows="4" placeholder="Who's the cook, and what do they make best?" style="padding:13px 16px;border:1px solid var(--line);border-radius:12px;font:inherit"></textarea>
+<button class="btn" type="submit" style="border:0;cursor:pointer;justify-self:start">Send</button>
+</form>
+</div></section>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><img src="img/logo.png" alt="Community Crumb" style="height:90px;width:auto;margin-bottom:8px"><p style="margin:0;color:var(--muted)">Baking together, sharing joy. Weber County, Utah.</p></div>
+<div><h4>Recipes</h4><a href="#recipes">Cookies</a><a href="#recipes">Bread &amp; Sourdough</a><a href="#recipes">Holiday Baking</a><a href="#community">Neighbor Recipes</a></div>
+<div><h4>Community</h4><a href="#community">Community Cooking</a><a href="#contact">Nominate a Cook</a><a href="#stickers">Stickers</a><a href="bakers.html">Community Bakers</a></div>
+<div><h4>Stay in touch</h4><a href="#join">Newsletter</a><a href="https://www.facebook.com/729027753621024">Facebook</a><a href="#contact">Contact</a></div>
+</div>
+<p class="fine">© 2026 Community Crumb</p>
+</div></footer>
+
+<script>
+var TO='EMAIL_TBD';
+function send(id,subj){var f=document.getElementById(id);f.addEventListener('submit',function(e){e.preventDefault();var d=new FormData(f),b='';for(var [k,v] of d.entries())b+=k+': '+v+'\n';location.href='mailto:'+TO+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(b);});}
+send('joinForm','Community Crumb sign-up');send('contactForm','Community Crumb message');
+</script>
+</body>
+</html>

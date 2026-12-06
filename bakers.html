@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Community Bakers | Find Home Bakers Near You | Community Crumb</title>
+<meta name="description" content="A free directory of home bakers and small bakeries. Find cookies, sourdough, cakes and more, and order straight from the baker.">
+<link rel="canonical" href="https://communitycrumb.com/bakers.html">
+<meta property="og:title" content="Community Crumb: recipes from our kitchen and our neighbors'">
+<meta property="og:description" content="Cookies, sourdough and family recipes, plus Community Cooking visits in neighbors' kitchens.">
+<meta property="og:image" content="https://communitycrumb.com/img/cookies-plate.jpg">
+<meta property="og:url" content="https://communitycrumb.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{--cream:#FEF7E7;--paper:#FFFDF8;--oat:#F3E7D3;--brown:#4A2C17;--ink:#33241A;--caramel:#B97A3E;--jam:#E10238;--jam-deep:#B8022E;--leaf:#6E8F5E;--line:#E9DCC5;--muted:#7A6656}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 "Nunito Sans","Segoe UI",Arial,sans-serif}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--brown);line-height:1.15;letter-spacing:.01em;margin:0 0 .4em}
+h2{font-size:clamp(28px,3.6vw,40px)}
+.serif{font-family:Lora,Georgia,serif}
+a{color:var(--jam-deep)}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+/* top strip */
+.strip{background:var(--brown);color:var(--cream);text-align:center;font-size:15px;padding:8px 14px}
+.strip a{color:#FFD9A8;font-weight:800}
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hd{display:flex;align-items:center;gap:18px;padding:10px 22px;max-width:1180px;margin:auto}
+.hd .brand img{height:84px;width:auto}
+nav.main{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+nav.main a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--brown);text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.main a:hover{background:var(--oat)}
+.sbtn{background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:40px;font-size:15px;white-space:nowrap}
+.srch{border:1px solid var(--line);border-radius:40px;padding:8px 14px;font:inherit;font-size:15px;width:170px;background:#fff}
+@media(max-width:860px){.hd{flex-wrap:wrap;gap:8px}.hd .brand img{height:64px}.sbtn{margin-left:auto}nav.main{order:3;flex:0 0 100%;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}nav.main a{white-space:nowrap;padding:6px 10px}.srch{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;max-width:1180px;margin:28px auto 0;padding:0 22px}
+.hero .ph{border-radius:22px 0 0 22px;overflow:hidden;min-height:440px;background:#ddd}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{background:var(--cream);border-radius:0 22px 22px 0;padding:48px 42px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--caramel);margin:0 0 10px}
+.hero h1{font-size:clamp(32px,4.2vw,50px)}
+.hero p{font-family:Lora,Georgia,serif;font-size:20px;margin:0 0 22px}
+.searchbig{display:flex;background:#fff;border:2px solid var(--line);border-radius:50px;overflow:hidden}
+.searchbig input{flex:1;min-width:0;border:0;padding:14px 20px;font:inherit;outline:0}
+.searchbig button{border:0;background:var(--brown);color:#fff;font-weight:800;padding:0 22px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips a{background:#fff;border:1px solid var(--line);border-radius:30px;padding:5px 14px;font-size:14px;font-weight:700;color:var(--brown);text-decoration:none}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .ph{border-radius:22px 22px 0 0;min-height:0;height:260px}.hero .tx{border-radius:0 0 22px 22px;padding:30px 24px}}
+section{padding:64px 0}
+.sec-hd{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.sec-hd a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none}
+/* category circles */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;text-align:center}
+.cat a{text-decoration:none;color:var(--brown);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.cat .c{width:150px;height:150px;border-radius:50%;overflow:hidden;margin:0 auto 10px;border:5px solid var(--cream);box-shadow:0 0 0 2px var(--line);background:var(--oat);display:flex;align-items:center;justify-content:center}
+.cat .c img{width:100%;height:100%;object-fit:cover}
+.cat .c.t{font:700 22px Cinzel,serif;color:var(--brown);padding:14px;line-height:1.1}
+/* community cooking feature */
+.cc{background:var(--cream)}
+.ccg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ccg .pic{border-radius:22px;overflow:hidden;position:relative}
+.ccg .pic img{width:100%;height:440px;object-fit:cover}
+.badge{position:absolute;left:18px;top:18px;background:var(--jam);color:#fff;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:30px}
+.steps{list-style:none;padding:0;margin:18px 0 24px}
+.steps li{display:flex;gap:14px;margin:12px 0}
+.steps b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brown);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif}
+.btn{display:inline-block;background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:40px}
+.btn.ghost{background:transparent;color:var(--brown)!important;border:2px solid var(--brown)}
+@media(max-width:860px){.ccg{grid-template-columns:1fr}.ccg .pic img{height:300px}}
+/* classics list */
+.classics{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:900px){.classics{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.classics{grid-template-columns:1fr}}
+.rc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rc .im{aspect-ratio:4/3;overflow:hidden;background:var(--oat);display:flex;align-items:center;justify-content:center;font:700 26px Cinzel,serif;color:var(--caramel);text-align:center;padding:20px}
+.rc .im:has(img){padding:0}.rc .im img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.rc .bd{padding:16px 18px 20px}
+.tag{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.rc h3{font-size:21px;margin:4px 0 6px}
+.rc p{margin:0;font-size:16px;color:var(--muted)}
+.soon{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--caramel)}
+/* stickers */
+.stk{background:var(--oat)}
+.stkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.st{background:#fff;border-radius:18px;padding:18px;text-align:center;border:1px solid var(--line)}
+.st img{width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:12px;background:#fff}
+.st h3{font-size:20px;margin:12px 0 4px}
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.about .pic img{border-radius:50% 50% 22px 22px;height:460px;width:100%;object-fit:cover}
+.about p{font-family:Lora,Georgia,serif;font-size:19px}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .pic img{height:320px}}
+/* newsletter */
+.news{background:var(--brown);color:var(--cream);border-radius:26px;padding:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.news h2{color:var(--cream)}
+.news form{display:flex;flex-direction:column;gap:10px}
+.news input,.news select{padding:13px 16px;border-radius:12px;border:0;font:inherit}
+.news button{background:var(--jam);color:#fff;border:0;font-weight:800;padding:14px;border-radius:40px;font-size:17px;cursor:pointer}
+@media(max-width:860px){.news{grid-template-columns:1fr;padding:28px}}
+/* footer */
+footer{background:var(--cream);border-top:1px solid var(--line);margin-top:64px;padding:44px 0 26px;font-size:16px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+footer h4{font-family:Cinzel,serif;color:var(--brown);margin:0 0 8px;font-size:17px}
+footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
+.fine{text-align:center;color:var(--muted);font-size:14px;margin-top:26px}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+.sgh{font-size:22px;margin:26px 0 12px;color:var(--caramel)}
+.stkg{display:flex!important;flex-wrap:wrap;justify-content:center;gap:20px}.stkg .st{flex:0 0 240px}
+.st{display:flex;flex-direction:column;align-items:center}
+.st img{width:190px;height:190px;object-fit:contain;background:#fff;border-radius:50%;box-shadow:0 2px 10px rgba(74,44,23,.12)}
+.season{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.st h3{font-size:17px;min-height:2.6em;margin:14px 0 2px;display:flex;align-items:center;justify-content:center}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stkg .st{flex:0 0 calc(50% - 10px)}.st img{width:130px;height:130px}.st h3{font-size:15px}}
+</style>
+
+<link rel="apple-touch-icon" href="img/logo.png">
+<meta name="theme-color" content="#4A2C17">
+<style>
+.bk-hero{background:var(--cream);padding:56px 0 40px}
+.bk-hero h1{font-size:clamp(32px,4.4vw,50px);margin:0 0 10px}
+.bk-hero p{font-family:Lora,Georgia,serif;font-size:20px;max-width:720px;margin:0 0 20px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.filters input,.filters select{padding:12px 16px;border:1px solid var(--line);border-radius:40px;font:inherit;background:#fff;min-width:0}
+.filters input{flex:1 1 260px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:30px;padding:7px 14px;font:700 14px "Nunito Sans",sans-serif;color:var(--brown);cursor:pointer}
+.chip.on{background:var(--brown);color:var(--cream);border-color:var(--brown)}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start}
+@media(max-width:900px){.bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.bgrid{grid-template-columns:1fr}}
+.bc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.bc .ph{aspect-ratio:4/3;background:var(--oat);display:flex;align-items:center;justify-content:center;text-align:center;padding:0}
+.bc .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.bc .bd{padding:16px 18px 20px}
+.bc h3{font-size:21px;margin:2px 0 4px}
+.town{font-size:15px;color:var(--muted);margin:0 0 8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.tags span{background:var(--cream);border:1px solid var(--line);border-radius:20px;font-size:13px;font-weight:700;padding:2px 10px;color:var(--brown)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{font-weight:800;font-size:14px;text-decoration:none;border:2px solid var(--brown);color:var(--brown);border-radius:30px;padding:6px 14px}
+.links a.main{background:var(--jam);border-color:var(--jam);color:#fff}
+.bc.empty{border:2px dashed var(--line);background:transparent}
+.bc.empty .ph{background:transparent;font:700 22px Cinzel,serif;color:var(--caramel);padding:20px}
+.detail{background:var(--cream);border-radius:22px;padding:30px;margin-top:28px;display:none;grid-template-columns:1fr 1.2fr;gap:30px}
+.detail.show{display:grid}
+.detail img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:760px){.detail{grid-template-columns:1fr}}
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.join label{font-weight:800;font-size:15px;color:var(--brown);display:flex;flex-direction:column;gap:6px}
+.join input,.join textarea,.join select{padding:12px 14px;border:1px solid var(--line);border-radius:12px;font:inherit;font-weight:400;background:#fff}
+.join .full{grid-column:1/-1}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:400}
+.checks label{flex-direction:row;align-items:center;font-weight:600;gap:6px}
+@media(max-width:600px){.join{grid-template-columns:1fr}}
+.thanks{display:none;background:#fff;border:2px solid var(--leaf);border-radius:16px;padding:20px;margin-top:14px}
+</style>
+</head><body>
+<div class="strip">New: <b>Community Bakers</b>, a free directory for home bakers and small bakeries. <a href="#join">Add your bakery →</a></div>
+<header><div class="hd">
+<a class="brand" href="index.html#top"><img src="img/logo.png" alt="Community Crumb"></a>
+<nav class="main"><a href="index.html#recipes">Recipes</a><a href="index.html#community">Community Cooking</a><a href="index.html#stickers">Stickers</a><a href="bakers.html" style="background:var(--oat)">Community Bakers</a><a href="index.html#about">About</a></nav>
+<input class="srch" type="search" placeholder="Search recipes" aria-label="Search recipes">
+<a class="sbtn" href="index.html#join">Subscribe</a>
+</div></header>
+<section class="bk-hero"><div class="wrap">
+<p class="kicker">Community Bakers</p>
+<h1>Find a home baker near you</h1>
+<p>Cookies, sourdough, cakes, jams and more, made by real people in real kitchens. Every baker here links to their own site, page or order form, so you buy straight from them.</p>
+<div class="filters">
+<input id="q" type="search" placeholder="Search by name, town or treat" aria-label="Search bakers">
+<select id="town" aria-label="Filter by town"><option value="">Any town</option></select>
+</div>
+<div class="filters" id="chips"></div>
+</div></section>
+
+<section style="padding-top:36px"><div class="wrap">
+<div class="bgrid" id="grid"></div>
+<p id="none" style="display:none">No bakers match that yet. <a href="#join">Know one? Invite them to join.</a></p>
+<div class="detail" id="detail"></div>
+</div></section>
+
+<section class="stk" id="join"><div class="wrap" style="max-width:900px">
+<p class="kicker">Free to join</p>
+<h2>Add your bakery</h2>
+<p>Home bakers and small bakeries from any town are welcome. Listing is free. Every listing is reviewed before it goes live, and only what you choose is shown: no home addresses or personal phone numbers unless you want them listed.</p>
+<form class="join" id="joinForm">
+<label>Bakery name<input name="bakery" required></label>
+<label>Your name<input name="name" required></label>
+<label>Email (not shown publicly)<input name="email" type="email" required></label>
+<label>Town<input name="town" required placeholder="Example: Huntsville, Utah"></label>
+<div class="full"><b style="color:var(--brown)">What do you make?</b><div class="checks">
+<label><input type="checkbox" name="makes" value="Cookies">Cookies</label><label><input type="checkbox" name="makes" value="Sourdough &amp; bread">Sourdough &amp; bread</label><label><input type="checkbox" name="makes" value="Cakes">Cakes</label><label><input type="checkbox" name="makes" value="Cupcakes">Cupcakes</label><label><input type="checkbox" name="makes" value="Pies">Pies</label><label><input type="checkbox" name="makes" value="Jams &amp; preserves">Jams &amp; preserves</label><label><input type="checkbox" name="makes" value="Gluten-free">Gluten-free</label><label><input type="checkbox" name="makes" value="Custom orders">Custom orders</label></div></div>
+<label>Website<input name="website" type="url" placeholder="https://"></label>
+<label>Facebook page<input name="facebook" type="url" placeholder="https://"></label>
+<label>Instagram<input name="instagram" type="url" placeholder="https://"></label>
+<label>Order link (if different)<input name="order" type="url" placeholder="https://"></label>
+<label class="full">How do people order or find you?<input name="how" placeholder="Example: order online, pickup by appointment, Saturday farmers market"></label>
+<label class="full">Tell us about your baking (2 or 3 sentences)<textarea name="story" rows="3"></textarea></label>
+<label class="full" style="flex-direction:row;align-items:flex-start;gap:10px;font-weight:600"><input type="checkbox" name="ok" required style="margin-top:6px">I'm the owner of this bakery, and Community Crumb may list the details above. I'll send 1 to 3 photos I took myself by reply email.</label>
+<div class="full"><button class="btn" type="submit" style="border:0;cursor:pointer">Send my listing</button></div>
+</form>
+<div class="thanks" id="thanks"><b>Thank you!</b> Your listing was sent for review. You'll get an email when it's live.</div>
+</div></section>
+<footer><div class="wrap">
+<div class="fg">
+<div><img src="img/logo.png" alt="Community Crumb" style="height:90px;width:auto;margin-bottom:8px"><p style="margin:0;color:var(--muted)">Baking together, sharing joy. Weber County, Utah.</p></div>
+<div><h4>Recipes</h4><a href="index.html#recipes">Cookies</a><a href="index.html#recipes">Bread &amp; Sourdough</a><a href="index.html#recipes">Holiday Baking</a><a href="index.html#community">Neighbor Recipes</a></div>
+<div><h4>Community</h4><a href="index.html#community">Community Cooking</a><a href="index.html#contact">Nominate a Cook</a><a href="index.html#stickers">Stickers</a></div>
+<div><h4>Stay in touch</h4><a href="index.html#join">Newsletter</a><a href="https://www.facebook.com/729027753621024">Facebook</a><a href="index.html#contact">Contact</a></div>
+</div>
+<p class="fine">© 2026 Community Crumb</p>
+</div></footer>
+<script>
+{
+const BAKERS=[
+{id:"community-crumb",name:"Community Crumb",town:"Weber County, Utah",makes:["Cookies","Sourdough & bread"],img:"img/cookies-plate.jpg",story:"Homemade cookies and sourdough, plus Community Cooking: recipes and stories from neighbors' kitchens. Organic ingredients when we can, and free-range eggs.",how:"Orders reopening soon. Sign up on the home page to hear first.",links:[["Website","index.html",1],["Facebook","https://www.facebook.com/729027753621024"]]}
+];
+const CATS=["Cookies","Sourdough & bread","Cakes","Cupcakes","Pies","Jams & preserves","Gluten-free","Custom orders"];
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cat="";
+const grid=document.getElementById('grid'),q=document.getElementById('q'),town=document.getElementById('town'),chips=document.getElementById('chips'),none=document.getElementById('none'),det=document.getElementById('detail');
+[...new Set(BAKERS.map(b=>b.town))].sort().forEach(t=>{const o=document.createElement('option');o.value=t;o.textContent=t;town.appendChild(o)});
+chips.innerHTML=['All',...CATS].map(c=>'<button type="button" class="chip'+(c==='All'?' on':'')+'" data-c="'+esc(c==='All'?'':c)+'">'+esc(c)+'</button>').join('');
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b));draw()});
+function links(b){return b.links.map(l=>'<a class="'+(l[2]?'main':'')+'" href="'+esc(l[1])+'">'+esc(l[0])+'</a>').join('')}
+function card(b){return '<div class="bc"><div class="ph"><img src="'+esc(b.img)+'" alt="'+esc(b.name)+'"></div><div class="bd"><h3>'+esc(b.name)+'</h3><p class="town">'+esc(b.town)+'</p><div class="tags">'+b.makes.map(m=>'<span>'+esc(m)+'</span>').join('')+'</div><div class="links">'+links(b)+'<a href="#'+esc(b.id)+'">More</a></div></div></div>'}
+const empty='<div class="bc empty"><div class="ph">Your bakery here</div><div class="bd"><h3>Join Community Bakers</h3><p class="town">Any town. Free listing.</p><div class="links"><a class="main" href="#join">Add your bakery</a></div></div></div>';
+function draw(){const s=q.value.trim().toLowerCase(),t=town.value;
+const list=BAKERS.filter(b=>(!t||b.town===t)&&(!cat||b.makes.includes(cat))&&(!s||(b.name+' '+b.town+' '+b.makes.join(' ')+' '+b.story).toLowerCase().includes(s)));
+grid.innerHTML=list.map(card).join('')+empty;none.style.display=list.length?'none':'block'}
+function show(){const b=BAKERS.find(x=>x.id===location.hash.slice(1));if(!b){det.classList.remove('show');return}
+det.innerHTML='<img src="'+esc(b.img)+'" alt="'+esc(b.name)+'"><div><p class="kicker">Community Baker</p><h2>'+esc(b.name)+'</h2><p class="town">'+esc(b.town)+'</p><div class="tags">'+b.makes.map(m=>'<span>'+esc(m)+'</span>').join('')+'</div><p class="serif" style="font-size:18px">'+esc(b.story)+'</p><p><b>How to order:</b> '+esc(b.how)+'</p><div class="links">'+links(b)+'</div></div>';det.classList.add('show');det.scrollIntoView({behavior:'smooth',block:'start'})}
+q.addEventListener('input',draw);town.addEventListener('change',draw);window.addEventListener('hashchange',show);draw();show();
+const f=document.getElementById('joinForm');f.addEventListener('submit',e=>{e.preventDefault();f.style.display='none';document.getElementById('thanks').style.display='block'});
+}
+</script>
+</body>
+</html>
