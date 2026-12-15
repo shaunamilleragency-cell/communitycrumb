@@ -119,6 +119,8 @@ footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
 .gal3{grid-template-columns:repeat(3,1fr)}
 @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.stkg .st{flex:0 0 calc(50% - 10px)}.st img{width:130px;height:130px}.st h3{font-size:15px}}
+.cats{grid-template-columns:repeat(auto-fit,minmax(138px,1fr))!important;gap:18px!important}.cat .c{width:132px!important;height:132px!important}.cat .c.t{font-size:18px!important}
+.vs{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:36px;align-items:center;background:var(--cream);border-radius:22px;padding:26px}.vs img{border-radius:14px;width:100%}@media(max-width:800px){.vs{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -135,7 +137,7 @@ footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
 
 <header><div class="hd">
 <a class="brand" href="#top"><img src="img/logo.png" alt="Community Crumb"></a>
-<nav class="main"><a href="#recipes">Recipes</a><a href="#community">Community Cooking</a><a href="#stickers">Stickers</a><a href="bakers.html">Community Bakers</a><a href="#about">About</a></nav>
+<nav class="main"><a href="recipes.html">Recipes</a><a href="#community">Community Cooking</a><a href="#stickers">Stickers</a><a href="bakers.html">Community Bakers</a><a href="#about">About</a></nav>
 <input class="srch" type="search" placeholder="Search recipes" aria-label="Search recipes">
 <a class="sbtn" href="#join">Subscribe</a>
 </div></header>
@@ -152,13 +154,14 @@ footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
 </div>
 
 <section id="browse"><div class="wrap">
-<div class="sec-hd"><h2>Browse the kitchen</h2></div>
+<div class="sec-hd"><h2>Browse the kitchen</h2><a href="recipes.html">All recipes →</a></div>
 <div class="cats">
-<div class="cat"><a href="#recipes"><div class="c"><img src="img/cookies-tray.jpg" alt=""></div>Cookies</a></div>
-<div class="cat"><a href="#recipes"><div class="c"><img src="img/bread-jalapeno.jpg" alt=""></div>Bread &amp; Sourdough</a></div>
-<div class="cat"><a href="#recipes"><div class="c"><img src="img/tools.jpg" alt=""></div>Baking Basics</a></div>
-<div class="cat"><a href="#community"><div class="c t">From Our Neighbors</div>Neighbor Recipes</a></div>
-<div class="cat"><a href="#recipes"><div class="c"><img src="img/treat-wrap.jpg" alt=""></div>Gifts &amp; Treat Boxes</a></div>
+<div class="cat"><a href="recipes.html?kind=drinks"><div class="c"><img src="img/drink-peppermint-eggnog-latte.png" alt=""></div>Drinks · Valley Sips</a></div>
+<div class="cat"><a href="recipes.html?kind=cookies"><div class="c"><img src="img/cookies-tray.jpg" alt=""></div>Cookies</a></div>
+<div class="cat"><a href="recipes.html?kind=bread"><div class="c"><img src="img/bread-jalapeno.jpg" alt=""></div>Bread &amp; Sourdough</a></div>
+<div class="cat"><a href="recipes.html?kind=basics"><div class="c"><img src="img/tools.jpg" alt=""></div>Baking Basics</a></div>
+<div class="cat"><a href="recipes.html?kind=neighbor"><div class="c t">From Our Neighbors</div>Neighbor Recipes</a></div>
+<div class="cat"><a href="recipes.html?kind=gifts"><div class="c"><img src="img/treat-wrap.jpg" alt=""></div>Gifts &amp; Treat Boxes</a></div>
 <div class="cat"><a href="#stickers"><div class="c" style="background:#fff"><img src="img/sticker-santa-cookies.jpg" alt=""></div>Stickers</a></div>
 </div>
 </div></section>
@@ -178,6 +181,13 @@ footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
 </div>
 </div></section>
 
+<section id="valley-sips" style="padding-top:0"><div class="wrap">
+<div class="vs"><a href="valley-sips-peppermint-eggnog-latte.html"><img src="img/crumb-valley-sips-peppermint-eggnog-latte.png" alt="Valley Sips card: Peppermint Eggnog Latte three ways"></a>
+<div><p class="kicker">New every Wednesday</p><h2>This week's Valley Sips</h2>
+<p class="serif" style="font-size:19px">Peppermint Eggnog Latte, made three ways: classic 21+, no alcohol, and a no-coffee steamer, so everyone at the table gets a mug.</p>
+<p><a class="btn" href="valley-sips-peppermint-eggnog-latte.html">Get the recipe</a> <a class="btn ghost" href="recipes.html?kind=drinks">All Valley Sips</a></p>
+<p style="font-size:15px;color:var(--muted)">Valley Sips is shared with our friends at <a href="https://ogdenvalleyevent.com/">Ogden Valley Information &amp; Events</a>.</p></div></div>
+</div></section>
 <section id="recipes"><div class="wrap">
 <div class="sec-hd"><div><p class="kicker">The Community Crumb classics</p><h2>Our favorite cookies</h2></div><a href="#join">Get them first by email →</a></div>
 <p style="max-width:760px;margin-top:-6px">These are the cookies people asked for again and again. Each recipe is coming to the blog with step-by-step photos.</p>
@@ -237,7 +247,7 @@ footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
 <footer><div class="wrap">
 <div class="fg">
 <div><img src="img/logo.png" alt="Community Crumb" style="height:90px;width:auto;margin-bottom:8px"><p style="margin:0;color:var(--muted)">Baking together, sharing joy. Weber County, Utah.</p></div>
-<div><h4>Recipes</h4><a href="#recipes">Cookies</a><a href="#recipes">Bread &amp; Sourdough</a><a href="#recipes">Holiday Baking</a><a href="#community">Neighbor Recipes</a></div>
+<div><h4>Recipes</h4><a href="recipes.html">All recipes</a><a href="recipes.html?kind=drinks">Valley Sips drinks</a><a href="recipes.html?kind=cookies">Cookies</a><a href="recipes.html?kind=bread">Bread &amp; Sourdough</a><a href="recipes.html?season=christmas">Holiday Baking</a><a href="recipes.html?kind=neighbor">Neighbor Recipes</a></div>
 <div><h4>Community</h4><a href="#community">Community Cooking</a><a href="#contact">Nominate a Cook</a><a href="#stickers">Stickers</a><a href="bakers.html">Community Bakers</a></div>
 <div><h4>Stay in touch</h4><a href="#join">Newsletter</a><a href="https://www.facebook.com/729027753621024">Facebook</a><a href="#contact">Contact</a></div>
 </div>
