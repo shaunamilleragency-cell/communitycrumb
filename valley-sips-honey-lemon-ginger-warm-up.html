@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honey Lemon Ginger Warm-Up (3 ways) | Valley Sips | Community Crumb</title>
+<meta name="description" content="Honey Lemon Ginger Warm-Up three ways: classic (21+), no alcohol, and a no-coffee, no-alcohol version. Makes 1 serving in about 5 minutes.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+
+<style>
+:root{--cream:#FEF7E7;--paper:#FFFDF8;--oat:#F3E7D3;--brown:#4A2C17;--ink:#33241A;--caramel:#B97A3E;--jam:#E10238;--jam-deep:#B8022E;--leaf:#6E8F5E;--line:#E9DCC5;--muted:#7A6656}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 "Nunito Sans","Segoe UI",Arial,sans-serif}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;color:var(--brown);line-height:1.15;letter-spacing:.01em;margin:0 0 .4em}
+h2{font-size:clamp(28px,3.6vw,40px)}
+.serif{font-family:Lora,Georgia,serif}
+a{color:var(--jam-deep)}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+/* top strip */
+.strip{background:var(--brown);color:var(--cream);text-align:center;font-size:15px;padding:8px 14px}
+.strip a{color:#FFD9A8;font-weight:800}
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.hd{display:flex;align-items:center;gap:18px;padding:10px 22px;max-width:1180px;margin:auto}
+.hd .brand img{height:84px;width:auto}
+nav.main{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}
+nav.main a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:var(--brown);text-decoration:none;padding:8px 12px;border-radius:8px}
+nav.main a:hover{background:var(--oat)}
+.sbtn{background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:10px 18px;border-radius:40px;font-size:15px;white-space:nowrap}
+.srch{border:1px solid var(--line);border-radius:40px;padding:8px 14px;font:inherit;font-size:15px;width:170px;background:#fff}
+@media(max-width:860px){.hd{flex-wrap:wrap;gap:8px}.hd .brand img{height:64px}.sbtn{margin-left:auto}nav.main{order:3;flex:0 0 100%;width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}nav.main a{white-space:nowrap;padding:6px 10px}.srch{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:0;max-width:1180px;margin:28px auto 0;padding:0 22px}
+.hero .ph{border-radius:22px 0 0 22px;overflow:hidden;min-height:440px;background:#ddd}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{background:var(--cream);border-radius:0 22px 22px 0;padding:48px 42px;display:flex;flex-direction:column;justify-content:center}
+.kicker{font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:var(--caramel);margin:0 0 10px}
+.hero h1{font-size:clamp(32px,4.2vw,50px)}
+.hero p{font-family:Lora,Georgia,serif;font-size:20px;margin:0 0 22px}
+.searchbig{display:flex;background:#fff;border:2px solid var(--line);border-radius:50px;overflow:hidden}
+.searchbig input{flex:1;min-width:0;border:0;padding:14px 20px;font:inherit;outline:0}
+.searchbig button{border:0;background:var(--brown);color:#fff;font-weight:800;padding:0 22px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips a{background:#fff;border:1px solid var(--line);border-radius:30px;padding:5px 14px;font-size:14px;font-weight:700;color:var(--brown);text-decoration:none}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .ph{border-radius:22px 22px 0 0;min-height:0;height:260px}.hero .tx{border-radius:0 0 22px 22px;padding:30px 24px}}
+section{padding:64px 0}
+.sec-hd{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.sec-hd a{font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none}
+/* category circles */
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;text-align:center}
+.cat a{text-decoration:none;color:var(--brown);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px}
+.cat .c{width:150px;height:150px;border-radius:50%;overflow:hidden;margin:0 auto 10px;border:5px solid var(--cream);box-shadow:0 0 0 2px var(--line);background:var(--oat);display:flex;align-items:center;justify-content:center}
+.cat .c img{width:100%;height:100%;object-fit:cover}
+.cat .c.t{font:700 22px Cinzel,serif;color:var(--brown);padding:14px;line-height:1.1}
+/* community cooking feature */
+.cc{background:var(--cream)}
+.ccg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ccg .pic{border-radius:22px;overflow:hidden;position:relative}
+.ccg .pic img{width:100%;height:440px;object-fit:cover}
+.badge{position:absolute;left:18px;top:18px;background:var(--jam);color:#fff;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:30px}
+.steps{list-style:none;padding:0;margin:18px 0 24px}
+.steps li{display:flex;gap:14px;margin:12px 0}
+.steps b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--brown);color:var(--cream);display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif}
+.btn{display:inline-block;background:var(--jam);color:#fff!important;font-weight:800;text-decoration:none;padding:13px 24px;border-radius:40px}
+.btn.ghost{background:transparent;color:var(--brown)!important;border:2px solid var(--brown)}
+@media(max-width:860px){.ccg{grid-template-columns:1fr}.ccg .pic img{height:300px}}
+/* classics list */
+.classics{display:grid;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:900px){.classics{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.classics{grid-template-columns:1fr}}
+.rc{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rc .im{aspect-ratio:4/3;overflow:hidden;background:var(--oat);display:flex;align-items:center;justify-content:center;font:700 26px Cinzel,serif;color:var(--caramel);text-align:center;padding:20px}
+.rc .im:has(img){padding:0}.rc .im img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.rc .bd{padding:16px 18px 20px}
+.tag{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.rc h3{font-size:21px;margin:4px 0 6px}
+.rc p{margin:0;font-size:16px;color:var(--muted)}
+.soon{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--caramel)}
+/* stickers */
+.stk{background:var(--oat)}
+.stkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.st{background:#fff;border-radius:18px;padding:18px;text-align:center;border:1px solid var(--line)}
+.st img{width:100%;aspect-ratio:1/1;object-fit:contain;border-radius:12px;background:#fff}
+.st h3{font-size:20px;margin:12px 0 4px}
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.about .pic img{border-radius:50% 50% 22px 22px;height:460px;width:100%;object-fit:cover}
+.about p{font-family:Lora,Georgia,serif;font-size:19px}
+@media(max-width:860px){.about{grid-template-columns:1fr}.about .pic img{height:320px}}
+/* newsletter */
+.news{background:var(--brown);color:var(--cream);border-radius:26px;padding:44px;display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.news h2{color:var(--cream)}
+.news form{display:flex;flex-direction:column;gap:10px}
+.news input,.news select{padding:13px 16px;border-radius:12px;border:0;font:inherit}
+.news button{background:var(--jam);color:#fff;border:0;font-weight:800;padding:14px;border-radius:40px;font-size:17px;cursor:pointer}
+@media(max-width:860px){.news{grid-template-columns:1fr;padding:28px}}
+/* footer */
+footer{background:var(--cream);border-top:1px solid var(--line);margin-top:64px;padding:44px 0 26px;font-size:16px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+footer h4{font-family:Cinzel,serif;color:var(--brown);margin:0 0 8px;font-size:17px}
+footer a{color:var(--ink);text-decoration:none;display:block;margin:4px 0}
+.fine{text-align:center;color:var(--muted);font-size:14px;margin-top:26px}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+.sgh{font-size:22px;margin:26px 0 12px;color:var(--caramel)}
+.stkg{display:flex!important;flex-wrap:wrap;justify-content:center;gap:20px}.stkg .st{flex:0 0 240px}
+.st{display:flex;flex-direction:column;align-items:center}
+.st img{width:190px;height:190px;object-fit:contain;background:#fff;border-radius:50%;box-shadow:0 2px 10px rgba(74,44,23,.12)}
+.season{font-weight:800;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:var(--leaf)}
+.st h3{font-size:17px;min-height:2.6em;margin:14px 0 2px;display:flex;align-items:center;justify-content:center}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+.gal3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.stkg .st{flex:0 0 calc(50% - 10px)}.st img{width:130px;height:130px}.st h3{font-size:15px}}
+</style>
+<style>
+.rp{max-width:1000px;margin:0 auto;padding:28px 20px 10px}
+.rp .kicker{margin:0}
+.rp h1{font-family:Cinzel,serif;color:var(--brown);font-size:clamp(32px,5vw,50px);margin:6px 0 8px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}
+.meta span{background:var(--oat);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.way{background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:18px}
+.way h2{font-family:"Nunito Sans",sans-serif;font-size:20px;margin:0 0 4px;color:var(--brown)}
+.way .lbl{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.5px;text-transform:uppercase;padding:4px 10px;border-radius:999px;color:#fff;background:var(--caramel)}
+.way.w2 .lbl{background:var(--leaf)} .way.w3 .lbl{background:var(--jam-deep)}
+.way ul{padding-left:20px;margin:10px 0 0;font-size:18px;line-height:1.6}
+.steps{margin-top:22px;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:18px 22px}
+.steps h2{font-family:Cinzel,serif;color:var(--brown);margin:0 0 6px}
+.steps ol{font-size:18px;line-height:1.7;margin:0;padding-left:22px}
+.note{font-size:16px;color:var(--muted);margin-top:14px}
+.card-img{margin-top:26px;text-align:center}
+.card-img img{display:block;margin:0 auto;max-width:540px;width:100%;border-radius:14px;border:1px solid var(--line)}
+@media(max-width:800px){.ways{grid-template-columns:1fr}}
+@media print{header,footer,.tools,.card-img,.noprint{display:none!important} body{background:#fff} .way,.steps{break-inside:avoid}}
+</style><link rel="stylesheet" href="reviews.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Recipe", "name": "Honey Lemon Ginger Warm-Up, 3 ways", "image": ["https://communitycrumb.com/img/drink-honey-lemon-ginger-warm-up.png"], "author": {"@type": "Organization", "name": "Community Crumb"}, "description": "Honey Lemon Ginger Warm-Up three ways: classic (21+), no alcohol, and a no-coffee, no-alcohol version. Makes 1 serving in about 5 minutes.", "recipeCategory": "Drink", "recipeYield": "1 serving", "totalTime": "PT10M", "keywords": "honey lemon ginger warm-up, no alcohol, no coffee, Winter drink", "recipeIngredient": ["1 cup hot water", "1 Tbsp honey", "1 Tbsp lemon juice + 3 slices fresh ginger", "1 cinnamon stick"], "recipeInstructions": [{"@type": "HowToStep", "text": "Steep the ginger slices in the hot water (or tea) for 5 minutes."}, {"@type": "HowToStep", "text": "Stir in the honey and lemon until the honey melts, then the rest."}, {"@type": "HowToStep", "text": "Garnish with a lemon slice."}]}</script>
+<style>.back{display:inline-block;font-weight:800;font-size:15px;text-decoration:none;margin-bottom:10px}</style>
+</head><body>
+<header><div class="hd">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="Community Crumb"></a>
+<nav class="main"><a href="recipes.html">Recipes</a><a href="index.html#community">Community Cooking</a><a href="index.html#stickers">Stickers</a><a href="bakers.html">Community Bakers</a><a href="index.html#about">About</a></nav>
+<input class="srch" type="search" placeholder="Search recipes" aria-label="Search recipes">
+<a class="sbtn" href="index.html#join">Subscribe</a>
+</div></header>
+<main class="rp">
+<a class="back noprint" href="recipes.html?kind=drinks">← Back to Drinks · Valley Sips</a>
+<p class="kicker">Valley Sips · seasonal drinks</p>
+<h1>Honey Lemon Ginger Warm-Up, 3 ways</h1>
+<div id="sum"></div>
+<div class="meta"><span>Makes 1 mug</span><span>About 10 minutes</span><span>Classic · No alcohol · No coffee</span></div>
+<div class="diet" aria-label="Diet tags"><span>No alcohol version</span><span>No coffee version</span></div>
+<div class="tools noprint"><a class="btn" href="#" onclick="window.print();return false">Print this recipe</a><a class="btn ghost" href="#reviews">Rate it</a><a class="btn ghost" href="index.html#join">Get recipes by email</a></div>
+<div class="ways">
+<div class="way w1"><span class="lbl">Classic · 21+</span><h2>Honey Lemon Ginger Warm-Up</h2>
+<ul><li>1 cup hot water</li><li>1 Tbsp honey</li><li>1 Tbsp lemon juice + 3 slices fresh ginger</li><li>1 oz whiskey</li></ul></div>
+<div class="way w2"><span class="lbl">No alcohol</span><h2>With black tea</h2>
+<ul><li>1 cup hot black tea</li><li>1 Tbsp honey</li><li>1 Tbsp lemon juice + 3 slices fresh ginger</li><li>1 cinnamon stick</li></ul></div>
+<div class="way w3"><span class="lbl">No coffee · no alcohol</span><h2>No tea either</h2>
+<ul><li>1 cup hot water</li><li>1 Tbsp honey</li><li>1 Tbsp lemon juice + 3 slices fresh ginger</li><li>1 cinnamon stick</li></ul></div>
+</div>
+<div class="steps"><h2>How to make it</h2><ol>
+<li>Steep the ginger slices in the hot water (or tea) for 5 minutes.</li><li>Stir in the honey and lemon until the honey melts, then the rest.</li><li>Garnish with a lemon slice.</li></ol>
+<p class="note">Never give honey to babies under 1 year old.</p></div>
+<p class="note" style="margin-top:18px">Community Crumb is a proud contributor to <a href="https://ogdenvalleyevent.com/">Ogden Valley Information &amp; Events</a>, where Valley Sips posts every Wednesday.</p>
+<section class="reviews noprint" id="reviews"><h2>Made it? Rate it</h2>
+<div id="rlist"></div>
+<h3 style="font-family:'Nunito Sans',sans-serif;font-size:21px;margin:22px 0 0;color:var(--brown)">Leave your stars and a note</h3>
+<div id="rform"></div></section>
+<div class="card-img"><img src="img/crumb-valley-sips-honey-lemon-ginger-warm-up.png" alt="Community Crumb Valley Sips card: Honey Lemon Ginger Warm-Up three ways"></div>
+</main>
+<footer><div class="wrap">
+<div class="fg">
+<div><img src="img/logo.png" alt="Community Crumb" style="height:90px;width:auto;margin-bottom:8px"><p style="margin:0;color:var(--muted)">Baking together, sharing joy. Weber County, Utah.</p></div>
+<div><h4>Recipes</h4><a href="recipes.html">All recipes</a><a href="recipes.html?kind=drinks">Valley Sips drinks</a><a href="recipes.html?kind=cookies">Cookies</a><a href="recipes.html?kind=bread">Bread &amp; Sourdough</a><a href="recipes.html?season=christmas">Holiday Baking</a><a href="recipes.html?kind=neighbor">Neighbor Recipes</a></div>
+<div><h4>Community</h4><a href="index.html#community">Community Cooking</a><a href="index.html#contact">Nominate a Cook</a><a href="index.html#stickers">Stickers</a><a href="bakers.html">Community Bakers</a></div>
+<div><h4>Stay in touch</h4><a href="index.html#join">Newsletter</a><a href="https://www.facebook.com/729027753621024">Facebook</a><a href="index.html#contact">Contact</a></div>
+</div>
+<p class="fine">© 2026 Community Crumb</p>
+</div></footer>
+<script src="reviews.js"></script>
+<script>CrumbReviews.mountRecipe({slug:"valley-sips-honey-lemon-ginger-warm-up",versions:["Classic (21+)", "No alcohol (with black tea)", "No coffee · no alcohol (no tea either)"],summaryId:"sum",listId:"rlist",formId:"rform"});</script>
+</body></html>
